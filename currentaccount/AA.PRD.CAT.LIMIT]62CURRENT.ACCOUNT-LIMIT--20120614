@@ -1,0 +1,45 @@
+{
+   "dateTime": ["2605030515"],
+   "limitReference": "100",
+   "singleLimit": "Y",
+   "NrAttribute": [
+      {
+         "nrOptions": ["NEGOTIABLE"],
+         "nrAttribute": "LIMIT.REFERENCE"
+      },
+      {
+         "nrOptions": ["NON-NEGOTIABLE"],
+         "nrAttribute": "TOLERANCE.CCY"
+      },
+      {
+         "nrOptions": ["NON-NEGOTIABLE"],
+         "nrAttribute": "TOLERANCE.AMT"
+      },
+      {
+         "nrOptions": ["NON-NEGOTIABLE"],
+         "nrAttribute": "CUSTOMER.OD.STATUS"
+      },
+      {
+         "nrOptions": ["NON-NEGOTIABLE"],
+         "nrAttribute": "OD.PERIOD"
+      },
+      {
+         "nrOptions": ["NON-NEGOTIABLE"],
+         "nrAttribute": "OD.STATUS"
+      }
+   ],
+   "currNo": "3",
+   "description": ["Default Overdraft Limit"],
+   "defaultNegotiable": "YES",
+   "authoriser": "28408_OFFICER",
+   "defaultAttrOption": "RESETTING",
+   "idComp1": "CURRENT.ACCOUNT",
+   "allowNetting": "YES",
+   "coCode": "GB0010001",
+   "limitAmount": "0.00",
+   "inputter": ["28408_OFFICER"],
+   "limitSerial": "NEW",
+   "idComp4": "20120614",
+   "deptCode": "1",
+   "idComp2": "LIMIT"
+}

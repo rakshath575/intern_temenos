@@ -1,0 +1,14 @@
+{
+   "idComp1": "SAVINGS.ACCOUNT",
+   "dateTime": ["2605030459"],
+   "currNo": "3",
+   "coCode": "GB0010001",
+   "description": ["Fully Negotiable"],
+   "defaultNegotiable": "YES",
+   "inputter": ["80490_OFFICER"],
+   "idComp5": "20120614",
+   "idComp3": "USD",
+   "authoriser": "80490_OFFICER",
+   "deptCode": "1",
+   "idComp2": "BALANCE.MAINTENANCE"
+}

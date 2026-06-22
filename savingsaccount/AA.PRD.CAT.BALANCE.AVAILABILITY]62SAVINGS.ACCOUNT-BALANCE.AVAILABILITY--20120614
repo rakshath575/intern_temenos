@@ -1,0 +1,129 @@
+{
+   "dateTime": ["2605030459"],
+   "NrAttribute": [
+      {
+         "nrOptions": ["NEGOTIABLE"],
+         "nrAttribute": "LIMIT.CHECK"
+      },
+      {
+         "nrOptions": ["NEGOTIABLE"],
+         "nrAttribute": "OVERDRAWN.ACTION"
+      },
+      {
+         "nrOptions": ["NEGOTIABLE"],
+         "nrAttribute": "OD.CHARGE.ACTION"
+      },
+      {
+         "nrOptions": ["NEGOTIABLE"],
+         "nrAttribute": "OVERDRAFT.GRACE"
+      }
+   ],
+   "currNo": "4",
+   "ToleranceAmount": [
+      {
+         "toleranceCcy": "USD",
+         "toleranceAmount": "5.00"
+      },
+      {
+         "toleranceCcy": "JPY",
+         "toleranceAmount": "500.00"
+      }
+   ],
+   "ActivityClass": [
+      {
+         "ActCreditCheck": [{
+            "limitCheck": "OPT-IN",
+            "actCreditCheck": "WORKING"
+         }],
+         "overdrawnAction": "REJECT",
+         "odChargeAction": "WAIVE"
+      },
+      {
+         "onActivity": "ACCOUNTS-LCYCASHDRAW-ARRANGEMENT",
+         "ActCreditCheck": [{
+            "limitCheck": "OPT-OUT",
+            "actCreditCheck": "USABLE.BALANCE"
+         }],
+         "overdrawnAction": "SETTLE",
+         "odChargeAction": "WAIVE"
+      },
+      {
+         "onActivity": "ACCOUNTS-FCYCASHDRAW-ARRANGEMENT",
+         "ActCreditCheck": [{
+            "limitCheck": "OPT-OUT",
+            "actCreditCheck": "USABLE.BALANCE"
+         }],
+         "overdrawnAction": "SETTLE",
+         "odChargeAction": "WAIVE"
+      },
+      {
+         "onActivity": "ACCOUNTS-ENCASHCHQ-ARRANGEMENT",
+         "ActCreditCheck": [{
+            "limitCheck": "OPT-OUT",
+            "actCreditCheck": "USABLE.BALANCE"
+         }],
+         "overdrawnAction": "SETTLE",
+         "odChargeAction": "WAIVE"
+      },
+      {
+         "onActivity": "ACCOUNTS-ATMDRAW-ARRANGEMENT",
+         "ActCreditCheck": [{
+            "limitCheck": "OPT-IN",
+            "actCreditCheck": "USABLE.BALANCE"
+         }],
+         "overdrawnAction": "REJECT",
+         "odChargeAction": "WAIVE"
+      },
+      {
+         "onActivity": "ACCOUNTS-POS.PAYMENT-ARRANGEMENT",
+         "ActCreditCheck": [{
+            "limitCheck": "OPT-OUT",
+            "actCreditCheck": "USABLE.BALANCE"
+         }],
+         "overdrawnAction": "REJECT",
+         "odChargeAction": "WAIVE"
+      },
+      {
+         "activityClass": "ACCOUNTS-DEBIT-ARRANGEMENT",
+         "ActCreditCheck": [{
+            "limitCheck": "OPT-IN",
+            "actCreditCheck": "USABLE.BALANCE"
+         }],
+         "overdrawnAction": "POST",
+         "odChargeAction": "ASSESS"
+      },
+      {
+         "onActivity": "ACCOUNTS-FUND-DEPOSIT",
+         "ActCreditCheck": [{
+            "limitCheck": "OPT-OUT",
+            "actCreditCheck": "WORK-LOCKED"
+         }],
+         "overdrawnAction": "REJECT",
+         "odChargeAction": "WAIVE"
+      },
+      {
+         "onActivity": "ACCOUNTS-CAPITALISE-SCHEDULE",
+         "ActCreditCheck": [{
+            "limitCheck": "OPT-OUT",
+            "actCreditCheck": "WORK-LOCKED"
+         }],
+         "overdrawnAction": "REJECT",
+         "odChargeAction": "WAIVE"
+      }
+   ],
+   "description": ["NSF Accounts Availability Param"],
+   "defaultNegotiable": "NO",
+   "odChargeRevAction": "REVERSE",
+   "authoriser": "80490_OFFICER",
+   "overdraftGrace": "1D",
+   "idComp1": "SAVINGS.ACCOUNT",
+   "creditCheck": "COMPONENT",
+   "coCode": "GB0010001",
+   "inputter": ["80490_OFFICER"],
+   "overdraftProcessing": "YES",
+   "override": ["AA-AA.PRD.DES.ALREADY.EXISTS}Amending a product condition with an older effective date may result in enormous reverse and replay"],
+   "idComp4": "20120614",
+   "availBalUpd": "DEBITS",
+   "deptCode": "1",
+   "idComp2": "BALANCE.AVAILABILITY"
+}

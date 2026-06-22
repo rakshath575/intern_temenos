@@ -1,0 +1,26 @@
+{
+   "dateTime": ["2605030515"],
+   "NrAttribute": [{
+      "nrOptions": [
+         "NEGOTIABLE",
+         "NON-RESETTING"
+      ],
+      "nrAttribute": "PRIMARY.OFFICER"
+   }],
+   "currNo": "3",
+   "description": ["Retail Operations"],
+   "defaultNegotiable": "NO",
+   "authoriser": "28408_OFFICER",
+   "defaultAttrOption": "RESETTING",
+   "idComp1": "CURRENT.ACCOUNT",
+   "OtherOfficer": [{
+      "officerRole": "APPROVAL",
+      "otherOfficer": "27"
+   }],
+   "coCode": "GB0010001",
+   "primaryOfficer": "26",
+   "inputter": ["28408_OFFICER"],
+   "idComp5": "20120614",
+   "deptCode": "1",
+   "idComp2": "OFFICERS"
+}

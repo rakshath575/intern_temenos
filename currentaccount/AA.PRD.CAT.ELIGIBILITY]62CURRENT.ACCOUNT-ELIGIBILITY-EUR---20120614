@@ -1,0 +1,31 @@
+{
+   "dateTime": ["2605030515"],
+   "custStaticReview": "YES",
+   "NrAttribute": [{
+      "nrOptions": [
+         "NEGOTIABLE",
+         "OVERRIDE"
+      ],
+      "nrAttribute": "ELIGIBILE.DEFAULT.PRD"
+   }],
+   "currNo": "3",
+   "description": ["Age greater than 18 years"],
+   "defaultNegotiable": "NO",
+   "authoriser": "28408_OFFICER",
+   "eligibileDefaultPrd": "CURRENT.DEFAULT",
+   "defaultAttrOption": "RESETTING",
+   "idComp1": "CURRENT.ACCOUNT",
+   "coCode": "GB0010001",
+   "inputter": ["28408_OFFICER"],
+   "Rule": [{
+      "failureAction": "CHANGE.PRODUCT",
+      "failureType": "ERROR",
+      "rule": "CUSTOMER.AGE.LT.18"
+   }],
+   "idComp6": "20120614",
+   "periodicReview": "YES",
+   "idComp3": "EUR",
+   "deptCode": "1",
+   "reviewFrequency": "e1Y e0M e0W e0D e0F",
+   "idComp2": "ELIGIBILITY"
+}

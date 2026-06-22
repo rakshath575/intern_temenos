@@ -1,0 +1,38 @@
+{
+   "dateTime": ["2605030459"],
+   "custStaticReview": "YES",
+   "NrAttribute": [{
+      "nrOptions": [
+         "NEGOTIABLE",
+         "OVERRIDE"
+      ],
+      "nrAttribute": "ELIGIBILE.DEFAULT.PRD"
+   }],
+   "currNo": "3",
+   "description": ["Resident at least 18 Years Old"],
+   "defaultNegotiable": "NO",
+   "authoriser": "80490_OFFICER",
+   "eligibileDefaultPrd": "SAVINGS.DEFAULT",
+   "defaultAttrOption": "RESETTING",
+   "idComp1": "SAVINGS.ACCOUNT",
+   "coCode": "GB0010001",
+   "inputter": ["80490_OFFICER"],
+   "Rule": [
+      {
+         "failureAction": "CHANGE.PRODUCT",
+         "failureType": "ERROR",
+         "rule": "CUSTOMER.AGE.LT.18"
+      },
+      {
+         "failureAction": "CHANGE.PRODUCT",
+         "failureType": "ERROR",
+         "rule": "IS.CUSTOMER.FOREIGNER"
+      }
+   ],
+   "idComp6": "20120614",
+   "periodicReview": "YES",
+   "idComp3": "USD",
+   "deptCode": "1",
+   "reviewFrequency": "e1Y e0M e0W e0D e0F",
+   "idComp2": "ELIGIBILITY"
+}

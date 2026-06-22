@@ -1,0 +1,18 @@
+{
+   "dateTime": ["2605030459"],
+   "closureActivity": ["ACCOUNTS-SETTLE-PAYOFF"],
+   "currNo": "3",
+   "description": ["Closure for Savings Accounts"],
+   "defaultNegotiable": "YES",
+   "closureType": "BALANCE",
+   "closureMethod": "AUTOMATIC",
+   "postingRestrict": "90",
+   "closeOnline": "YES",
+   "authoriser": "80490_OFFICER",
+   "idComp1": "SAVINGS.ACCOUNT",
+   "coCode": "GB0010001",
+   "inputter": ["80490_OFFICER"],
+   "idComp4": "20120614",
+   "deptCode": "1",
+   "idComp2": "CLOSURE"
+}

@@ -1,0 +1,13 @@
+{
+   "idComp1": "CURRENT.ACCOUNT",
+   "dateTime": ["2605030515"],
+   "currNo": "3",
+   "coCode": "GB0010001",
+   "description": ["Charge Override Record"],
+   "defaultNegotiable": "YES",
+   "inputter": ["28408_OFFICER"],
+   "idComp4": "20120614",
+   "authoriser": "28408_OFFICER",
+   "deptCode": "1",
+   "idComp2": "CHARGE.OVERRIDE"
+}

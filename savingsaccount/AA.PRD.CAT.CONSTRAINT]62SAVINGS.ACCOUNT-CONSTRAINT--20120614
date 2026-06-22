@@ -1,0 +1,30 @@
+{
+   "idComp1": "SAVINGS.ACCOUNT",
+   "dateTime": ["2605030459"],
+   "Type": [
+      {
+         "result": "OVERRIDE",
+         "activityFunction": "REVERSE",
+         "type": "STATEMENT.PERIOD"
+      },
+      {
+         "result": "OVERRIDE",
+         "type": "FINANCIAL.YEAR"
+      },
+      {
+         "result": "OVERRIDE",
+         "period": "90D",
+         "activityFunction": "INPUT",
+         "type": "PERIOD"
+      }
+   ],
+   "currNo": "3",
+   "coCode": "GB0010001",
+   "description": ["Constraint for Accounts"],
+   "defaultNegotiable": "NO",
+   "inputter": ["80490_OFFICER"],
+   "idComp4": "20120614",
+   "authoriser": "80490_OFFICER",
+   "deptCode": "1",
+   "idComp2": "CONSTRAINT"
+}

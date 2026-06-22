@@ -1,0 +1,103 @@
+{
+   "dateTime": ["2605030459"],
+   "autoSettle": "YES",
+   "NrAttribute": [
+      {
+         "nrOptions": ["NEGOTIABLE"],
+         "nrAttribute": "APP.METHOD"
+      },
+      {
+         "nrOptions": ["NEGOTIABLE"],
+         "nrAttribute": "APP.PERIOD"
+      }
+   ],
+   "currNo": "3",
+   "ActivityId": [
+      {
+         "activityId": "ACCOUNTS-INTLCASHBACK-ARRANGEMENT",
+         "Charge": [{
+            "charge": "TXNFEE",
+            "appMethod": "CAPITALISE"
+         }]
+      },
+      {
+         "activityId": "ACCOUNTS-SETTLE-PAYOFF",
+         "Charge": [{
+            "charge": "CLOSUREFEE",
+            "appMethod": "CAPITALISE"
+         }]
+      },
+      {
+         "activityId": "ACCOUNTS-SCHEDULE.CHARGE-DORMANCY*INACTIVE",
+         "Charge": [{
+            "charge": "DORMANCYFEE",
+            "appMethod": "CAPITALISE"
+         }]
+      },
+      {
+         "activityId": "ACCOUNTS-SCHEDULE.CHARGE-DORMANCY*DORMANT",
+         "Charge": [{
+            "charge": "DORMANCYFEE",
+            "appMethod": "CAPITALISE"
+         }]
+      },
+      {
+         "activityId": "ACCOUNTS-SCHEDULE.CHARGE-DORMANCY*UNCLAIMED",
+         "Charge": [{
+            "charge": "DORMANCYFEE",
+            "appMethod": "CAPITALISE"
+         }]
+      },
+      {
+         "activityId": "ACCOUNTS-COLLECT.CHARGE-ARRANGEMENT*PAY.WITH.LIMIT",
+         "Charge": [{
+            "charge": "LIMITFEES",
+            "appMethod": "CAPITALISE"
+         }]
+      },
+      {
+         "activityId": "ACCOUNTS-COLLECT.CHARGE-ARRANGEMENT*PAY.OUTSIDE.LIMIT",
+         "Charge": [{
+            "charge": "PAYFEES",
+            "appMethod": "CAPITALISE"
+         }]
+      },
+      {
+         "activityId": "ACCOUNTS-COLLECT.CHARGE-ARRANGEMENT*RETURN.OUTSIDE.LIMIT",
+         "Charge": [{
+            "charge": "RETURNFEES",
+            "appMethod": "CAPITALISE"
+         }]
+      },
+      {
+         "activityId": "ACCOUNTS-COLLECT.CHARGE-ARRANGEMENT*RETURN.WITH.LIMIT",
+         "Charge": [{
+            "charge": "RETURNFEES",
+            "appMethod": "CAPITALISE"
+         }]
+      },
+      {
+         "activityId": "ACCOUNTS-COLLECT.CHARGE-ARRANGEMENT*REVERSE",
+         "Charge": [{
+            "charge": "NSFREVERSALFEES",
+            "appMethod": "CAPITALISE"
+         }]
+      },
+      {
+         "activityId": "ACCOUNTS-RECORD.EVENT-DORMANCY.CLOSURE",
+         "Charge": [{
+            "charge": "DORCLOSEADVFEE",
+            "appMethod": "CAPITALISE"
+         }]
+      }
+   ],
+   "description": ["Activity Chrgs - Savings Acct NSF"],
+   "defaultNegotiable": "NO",
+   "authoriser": "80490_OFFICER",
+   "idComp1": "SAVINGS.ACCOUNT",
+   "coCode": "GB0010001",
+   "inputter": ["80490_OFFICER"],
+   "idComp5": "20120614",
+   "deptCode": "1",
+   "idComp2": "ACTIVITY.CHARGES"
+}

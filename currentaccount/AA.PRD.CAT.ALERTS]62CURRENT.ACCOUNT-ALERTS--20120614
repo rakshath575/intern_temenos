@@ -1,0 +1,256 @@
+{
+   "dateTime": ["2605030515"],
+   "currNo": "5",
+   "description": ["Account Alerts"],
+   "defaultNegotiable": "YES",
+   "authoriser": "28408_OFFICER",
+   "idComp1": "CURRENT.ACCOUNT",
+   "coCode": "GB0010001",
+   "Event": [
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER"
+         ],
+         "event": "AR.ACCOUNT.CLOSURE.REQUEST"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER"
+         ],
+         "event": "CREDIT.INT.CAP"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER"
+         ],
+         "event": "STO.SETUP"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER"
+         ],
+         "event": "STO.EXECUTED"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER"
+         ],
+         "event": "STO.AMEND"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER"
+         ],
+         "event": "INCOMING.TRANSFER"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER"
+         ],
+         "event": "STOP.PAYMENT.REVOKE"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER"
+         ],
+         "event": "CHQ.ISSUED"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER"
+         ],
+         "event": "ACCOUNT.AMEND.COND"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER",
+            "GUARANTOR"
+         ],
+         "event": "DD.FAILED"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER"
+         ],
+         "event": "DD.EXECUTED"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER",
+            "GUARANTOR"
+         ],
+         "event": "DD.CANCEL"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER",
+            "GUARANTOR"
+         ],
+         "event": "STO.RETRY.FAILED"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER"
+         ],
+         "event": "DD.SETUP.AMEND"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER"
+         ],
+         "event": "CHQ.NUMBER.DEBIT"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER",
+            "GUARANTOR"
+         ],
+         "event": "STO.FAILED"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER",
+            "GUARANTOR"
+         ],
+         "event": "ACCOUNT.OVERDRAWN"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER"
+         ],
+         "event": "DD.SETUP.NEW"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER",
+            "GUARANTOR"
+         ],
+         "event": "DD.RETRY.FAILED"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER"
+         ],
+         "event": "SALARY.CREDIT"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER"
+         ],
+         "event": "CHQ.DEBIT"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER"
+         ],
+         "event": "LARGE.DEPOSIT"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER"
+         ],
+         "event": "LARGE.WITHDRAWAL"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER",
+            "GUARANTOR"
+         ],
+         "event": "STOP.PAYMENT"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER"
+         ],
+         "event": "INTERNET.DEBIT"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER"
+         ],
+         "event": "UNCLEARED.BALANCE.ABOVE"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER"
+         ],
+         "event": "CLEARED.BALANCE.ABOVE"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER"
+         ],
+         "event": "WORKING.BALANCE.BELOW"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER"
+         ],
+         "event": "STO.CANCEL"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER"
+         ],
+         "event": "MINBAL.PREFERRED.RATE"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER"
+         ],
+         "event": "MINBAL.DISCOUNT"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER"
+         ],
+         "event": "ACCOUNT.CREDITED"
+      },
+      {
+         "role": [
+            "OWNER",
+            "JOINT.OWNER"
+         ],
+         "event": "ACCOUNT.DEBITED"
+      },
+      {"event": "PO.SWEEP.TRIGGER.DEBIT"},
+      {"event": "PO.SWEEP.TRIGGER.CREDIT"}
+   ],
+   "inputter": ["28408_OFFICER"],
+   "override": ["AA-AA.PRD.DES.ALREADY.EXISTS}Amending a product condition with an older effective date may result in enormous reverse and replay"],
+   "idComp4": "20120614",
+   "deptCode": "1",
+   "idComp2": "ALERTS"
+}

@@ -1,0 +1,64 @@
+{
+   "taxAdvice": "NO",
+   "dateTime": ["2605030459"],
+   "NrAttribute": [
+      {
+         "nrOptions": ["NON-NEGOTIABLE"],
+         "nrAttribute": "INT.CLOSING.ADVICE"
+      },
+      {
+         "nrOptions": ["NON-NEGOTIABLE"],
+         "nrAttribute": "FQU1.PRINT.STMT.TYPE"
+      },
+      {
+         "nrOptions": ["NON-NEGOTIABLE"],
+         "nrAttribute": "FQU1.STMT.ADD.ON"
+      },
+      {
+         "nrOptions": ["NON-NEGOTIABLE"],
+         "nrAttribute": "FQU1.PRINT.ATTR.NAME"
+      }
+   ],
+   "currNo": "3",
+   "IntStmtName": [{
+      "intStmtName": "QUATERLY",
+      "IntStmtProperty": [{
+         "intStmtFreq": "e0Y e3M e0W o31D e0F",
+         "intStmtProperty": "CRINTEREST"
+      }]
+   }],
+   "intClosingAdvice": "Y",
+   "fqu1DetailedStatement": "YES",
+   "description": ["Savings Account Statement Condition"],
+   "defaultNegotiable": "YES",
+   "stmtInfoProperty": [
+      "CRINTEREST",
+      "MGMTFEE"
+   ],
+   "authoriser": "80490_OFFICER",
+   "idComp1": "SAVINGS.ACCOUNT",
+   "stmtFqu1": ["20180531M0331"],
+   "descriptStatement": "NO",
+   "coCode": "GB0010001",
+   "Fqu1StmtAddOn": [
+      {
+         "fqu1AddOnReqd": "YES",
+         "fqu1StmtAddOn": "BALANCE.SUMMARY"
+      },
+      {
+         "fqu1AddOnReqd": "YES",
+         "fqu1StmtAddOn": "RATE.CHANGE"
+      }
+   ],
+   "ifNoMovement": "NO",
+   "inputter": ["80490_OFFICER"],
+   "Fqu1PrintAttrName": [
+      {"fqu1PrintAttrName": "Printing.Option"},
+      {"fqu1PrintAttrName": "Statement.Image"}
+   ],
+   "interestScale": "NO",
+   "idComp5": "20120614",
+   "deptCode": "1",
+   "fqu1PrintStmtType": "AR.STATEMENT",
+   "idComp2": "STATEMENT"
+}

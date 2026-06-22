@@ -1,0 +1,18 @@
+{
+   "dateTime": ["2605030515"],
+   "currNo": "3",
+   "description": ["Tax on Account interest"],
+   "defaultNegotiable": "YES",
+   "authoriser": "28408_OFFICER",
+   "idComp1": "CURRENT.ACCOUNT",
+   "coCode": "GB0010001",
+   "inputter": ["28408_OFFICER"],
+   "idComp5": "20120614",
+   "Property": [{
+      "propTaxCond": ["WHT"],
+      "property": "CRINTEREST"
+   }],
+   "idComp3": "SGD",
+   "deptCode": "1",
+   "idComp2": "TAX"
+}

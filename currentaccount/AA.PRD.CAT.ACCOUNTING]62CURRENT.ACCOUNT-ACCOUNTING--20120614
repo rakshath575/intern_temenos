@@ -1,0 +1,1068 @@
+{
+   "defMvmtCr": "890",
+   "defMvmtReCr": "MVT",
+   "dateTime": ["2605030515"],
+   "defMvmtReDr": "MVT",
+   "currNo": "3",
+   "defMvmtDr": "891",
+   "description": ["Accounting Rule for Customer Accts"],
+   "defaultNegotiable": "NO",
+   "adjustmentOption": "NEXT.CAP",
+   "PcConsolidation": [
+      {
+         "pcConsolMethod": "NET",
+         "pcConsolidation": "CHARGE"
+      },
+      {
+         "pcConsolMethod": "ITEMIZED",
+         "pcConsolidation": "TAX"
+      }
+   ],
+   "PropertyClass": [
+      {
+         "pcAdjustCm": "52251",
+         "pcBookingCm": "52251",
+         "PcAction": [
+            {
+               "pcRule": "ACCOUNTS-CHARGE",
+               "pcAction": "CAPITALISE"
+            },
+            {
+               "pcRule": "ACCOUNTS-CHARGE",
+               "pcAction": "MAKE.DUE"
+            },
+            {
+               "pcRule": "ACCOUNTS-CHARGE",
+               "pcAction": "REPAY"
+            },
+            {
+               "pcRule": "ACCOUNTS-CHARGE",
+               "pcAction": "PAY"
+            },
+            {
+               "pcRule": "ACCOUNTS-CHARGE",
+               "pcAction": "ADJUST.BILL"
+            },
+            {
+               "pcRule": "ACCOUNTS-CHARGE",
+               "pcAction": "CAPTURE.BILL"
+            },
+            {
+               "pcRule": "ACCOUNTS-CHARGE",
+               "pcAction": "DEF.MAKE.DUE"
+            },
+            {
+               "pcRule": "ACCOUNTS-CHARGE",
+               "pcAction": "ACT.CAPITALISE"
+            },
+            {
+               "pcRule": "ACCOUNTS-CHARGE",
+               "pcAction": "ACT.MAKE.DUE"
+            },
+            {
+               "pcRule": "ACCOUNTS-CHARGE",
+               "pcAction": "CHECK.SETTLE"
+            },
+            {
+               "pcRule": "ACCOUNTS-CHARGE",
+               "pcAction": "DEFER.MAKEDUE"
+            },
+            {
+               "pcRule": "ACCOUNTS-CHARGE",
+               "pcAction": "DEFER.CAPITALISE"
+            },
+            {
+               "pcRule": "ACCOUNTS-CHARGE",
+               "pcAction": "ADJUST.INFO.BILL"
+            },
+            {
+               "pcRule": "ACCOUNTS-CHARGE",
+               "pcAction": "PAYOFF.CAPITALISE"
+            },
+            {
+               "pcRule": "ACCOUNTS-CHARGE",
+               "pcAction": "CREDIT"
+            },
+            {
+               "pcRule": "ACCOUNTS-CHARGE",
+               "pcAction": "DEBIT"
+            },
+            {
+               "pcRule": "ACCOUNTS-CHARGE",
+               "pcAction": "SUSPEND"
+            },
+            {
+               "pcRule": "ACCOUNTS-CHARGE",
+               "pcAction": "RESUME"
+            }
+         ],
+         "pcBookingPm": "52251",
+         "propertyClass": "CHARGE",
+         "pcBookingPy": "52252"
+      },
+      {
+         "pcAdjustCm": "51001",
+         "pcBookingCm": "51001",
+         "PcAction": [
+            {
+               "pcRule": "ACCOUNTS-INTEREST",
+               "pcAction": "CAPITALISE"
+            },
+            {
+               "pcRule": "ACCOUNTS-INTEREST",
+               "pcAction": "ACCRUE"
+            },
+            {
+               "pcRule": "ACCOUNTS-INTEREST",
+               "pcAction": "MAKE.DUE"
+            },
+            {
+               "pcRule": "ACCOUNTS-INTEREST",
+               "pcAction": "REPAY"
+            },
+            {
+               "pcRule": "ACCOUNTS-INTEREST",
+               "pcAction": "DEBIT"
+            },
+            {
+               "pcRule": "ACCOUNTS-INTEREST",
+               "pcAction": "CREDIT"
+            },
+            {
+               "pcRule": "ACCOUNTS-INTEREST",
+               "pcAction": "PAY"
+            },
+            {
+               "pcRule": "ACCOUNTS-INTEREST",
+               "pcAction": "ADJUST"
+            },
+            {
+               "pcRule": "ACCOUNTS-INTEREST",
+               "pcAction": "ADJUST.BILL"
+            },
+            {
+               "pcRule": "ACCOUNTS-INTEREST",
+               "pcAction": "CAPTURE.BILL"
+            },
+            {
+               "pcRule": "ACCOUNTS-INTEREST",
+               "pcAction": "DEFER.MAKEDUE"
+            },
+            {
+               "pcRule": "ACCOUNTS-INTEREST",
+               "pcAction": "DEFER.CAPITALISE"
+            },
+            {
+               "pcRule": "ACCOUNTS-INTEREST",
+               "pcAction": "PAYOFF.CAPITALISE"
+            },
+            {
+               "pcRule": "ACCOUNTS-INTEREST",
+               "pcAction": "RESUME"
+            },
+            {
+               "pcRule": "ACCOUNTS-INTEREST",
+               "pcAction": "SUSPEND"
+            }
+         ],
+         "pcBookingPm": "51001",
+         "propertyClass": "INTEREST",
+         "pcBookingPy": "51010"
+      },
+      {
+         "PcAction": [
+            {
+               "pcRule": "ACCOUNTS-ACCOUNT",
+               "pcAction": "DR.MOVEMENT"
+            },
+            {
+               "pcRule": "ACCOUNTS-ACCOUNT",
+               "pcAction": "CR.MOVEMENT"
+            },
+            {
+               "pcRule": "ACCOUNTS-ACCOUNT",
+               "pcAction": "CREDIT"
+            },
+            {
+               "pcRule": "ACCOUNTS-ACCOUNT",
+               "pcAction": "DEBIT"
+            },
+            {
+               "pcRule": "ACCOUNTS-ACCOUNT",
+               "pcAction": "SETTLE.SUSP"
+            },
+            {
+               "pcRule": "ACCOUNTS-ACCOUNT",
+               "pcAction": "FORCECREDIT"
+            },
+            {
+               "pcRule": "ACCOUNTS-ACCOUNT",
+               "pcAction": "FORCEDEBIT"
+            },
+            {
+               "pcRule": "ACCOUNTS-ACCOUNT",
+               "pcAction": "FUTURECREDIT"
+            },
+            {
+               "pcRule": "ACCOUNTS-ACCOUNT",
+               "pcAction": "FUTUREDEBIT"
+            },
+            {
+               "pcRule": "ACCOUNTS-ACCOUNT",
+               "pcAction": "RESERVEFUNDS"
+            },
+            {
+               "pcRule": "ACCOUNTS-ACCOUNT",
+               "pcAction": "CREDITPRENOTE"
+            },
+            {
+               "pcRule": "ACCOUNTS-ACCOUNT",
+               "pcAction": "BALANCE.TRANSFORM"
+            },
+            {
+               "pcRule": "ACCOUNTS-ACCOUNT",
+               "pcAction": "TRANSFORM"
+            },
+            {
+               "pcRule": "ACCOUNTS-ACCOUNT",
+               "pcAction": "RESTRUCTURE"
+            },
+            {
+               "pcRule": "ACCOUNTS-ACCOUNT",
+               "pcAction": "CONSOLIDATE"
+            },
+            {
+               "pcRule": "ACCOUNTS-ACCOUNT",
+               "pcAction": "BALANCE.MOVEMENT"
+            },
+            {
+               "pcRule": "ACCOUNTS-ACCOUNT",
+               "pcAction": "CREATE.INVOICE.BALANCE"
+            },
+            {
+               "pcRule": "ACCOUNTS-ACCOUNT",
+               "pcAction": "OFFSET.INVOICE.BALANCE"
+            },
+            {
+               "pcRule": "ACCOUNTS-ACCOUNT",
+               "pcAction": "REPAY"
+            },
+            {
+               "pcRule": "ACCOUNTS-ACCOUNT",
+               "pcAction": "RESUME"
+            },
+            {
+               "pcRule": "ACCOUNTS-ACCOUNT",
+               "pcAction": "SUSPEND"
+            },
+            {
+               "pcRule": "ACCOUNTS-ACCOUNT",
+               "pcAction": "PAY"
+            },
+            {
+               "pcRule": "ACCOUNTS-ACCOUNT",
+               "pcAction": "DUE.NOTICE"
+            },
+            {
+               "pcRule": "ACCOUNTS-ACCOUNT",
+               "pcAction": "CHANGE.NOTICE"
+            },
+            {
+               "pcRule": "ACCOUNTS-ACCOUNT",
+               "pcAction": "EXPIRE.BILL"
+            }
+         ],
+         "propertyClass": "ACCOUNT"
+      },
+      {
+         "pcAdjustCm": "52251",
+         "pcBookingCm": "52251",
+         "PcAction": [
+            {
+               "pcRule": "ACCOUNTS-PERIODICCHG",
+               "pcAction": "CAPITALISE"
+            },
+            {
+               "pcRule": "ACCOUNTS-PERIODICCHG",
+               "pcAction": "MAKE.DUE"
+            },
+            {
+               "pcRule": "ACCOUNTS-PERIODICCHG",
+               "pcAction": "REPAY"
+            },
+            {
+               "pcRule": "ACCOUNTS-PERIODICCHG",
+               "pcAction": "PAY"
+            },
+            {
+               "pcRule": "ACCOUNTS-PERIODICCHG",
+               "pcAction": "ISSUE.BILL"
+            },
+            {
+               "pcRule": "ACCOUNTS-PERIODICCHG",
+               "pcAction": "DEF.CHARGE"
+            },
+            {
+               "pcRule": "ACCOUNTS-PERIODICCHG",
+               "pcAction": "UPDATE"
+            },
+            {
+               "pcRule": "ACCOUNTS-PERIODICCHG",
+               "pcAction": "DEFER.MAKEDUE"
+            },
+            {
+               "pcRule": "ACCOUNTS-PERIODICCHG",
+               "pcAction": "DEFER.CAPITALISE"
+            },
+            {
+               "pcRule": "ACCOUNTS-PERIODICCHG",
+               "pcAction": "CAPTURE.BILL"
+            },
+            {
+               "pcRule": "ACCOUNTS-PERIODICCHG",
+               "pcAction": "ADJUST.BILL"
+            },
+            {
+               "pcRule": "ACCOUNTS-PERIODICCHG",
+               "pcAction": "ADJUST.INFO.BILL"
+            },
+            {
+               "pcRule": "ACCOUNTS-PERIODICCHG",
+               "pcAction": "PAYOFF.CAPITALISE"
+            },
+            {
+               "pcRule": "ACCOUNTS-PERIODICCHG",
+               "pcAction": "SUSPEND"
+            },
+            {
+               "pcRule": "ACCOUNTS-PERIODICCHG",
+               "pcAction": "RESUME"
+            }
+         ],
+         "pcBookingPm": "52251",
+         "propertyClass": "PERIODIC.CHARGES",
+         "pcBookingPy": "52252"
+      },
+      {
+         "PcAction": [
+            {
+               "pcRule": "ACCOUNTS-TAX",
+               "pcAction": "CAPITALISE"
+            },
+            {
+               "pcRule": "ACCOUNTS-TAX",
+               "pcAction": "MAKE.DUE"
+            },
+            {
+               "pcRule": "ACCOUNTS-TAX",
+               "pcAction": "ADJUST.INFO.BILL"
+            },
+            {
+               "pcRule": "ACCOUNTS-TAX",
+               "pcAction": "CAPTURE.BILL"
+            },
+            {
+               "pcRule": "ACCOUNTS-TAX",
+               "pcAction": "ADJUST.BILL"
+            },
+            {
+               "pcRule": "ACCOUNTS-TAX",
+               "pcAction": "PAYOFF.CAPITALISE"
+            },
+            {
+               "pcRule": "ACCOUNTS-TAX",
+               "pcAction": "REPAY"
+            }
+         ],
+         "propertyClass": "TAX"
+      },
+      {
+         "PcAction": [
+            {
+               "pcRule": "ACCOUNTS-SETTLE",
+               "pcAction": "ADVANCE.PAY"
+            },
+            {
+               "pcRule": "ACCOUNTS-SETTLE",
+               "pcAction": "DEBIT.SUSPPAY"
+            },
+            {
+               "pcRule": "ACCOUNTS-SETTLE",
+               "pcAction": "SETTLE"
+            }
+         ],
+         "propertyClass": "SETTLEMENT"
+      }
+   ],
+   "authoriser": "28408_OFFICER",
+   "idComp1": "CURRENT.ACCOUNT",
+   "coCode": "GB0010001",
+   "inputter": ["28408_OFFICER"],
+   "Property": [
+      {
+         "adjustCm": "50001",
+         "AcctAction": [
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "CAPITALISE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "ACCRUE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "MAKE.DUE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "REPAY"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "DEBIT"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "CREDIT"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "PAY"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "ADJUST"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "ADJUST.BILL"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "CAPTURE.BILL"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "DEFER.MAKEDUE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "DEFER.CAPITALISE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "PAYOFF.CAPITALISE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "RESUME"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "SUSPEND"
+            }
+         ],
+         "property": "CRINTEREST",
+         "bookingPy": "50010",
+         "bookingCm": "50001",
+         "negBookingPy": "55053",
+         "negBookingCm": "55052",
+         "bookingPm": "50001",
+         "negBookingPm": "55052"
+      },
+      {
+         "adjustCm": "50001",
+         "AcctAction": [
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "CAPITALISE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "ACCRUE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "MAKE.DUE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "REPAY"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "DEBIT"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "CREDIT"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "PAY"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "ADJUST"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "ADJUST.BILL"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "CAPTURE.BILL"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "DEFER.MAKEDUE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "DEFER.CAPITALISE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "PAYOFF.CAPITALISE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "RESUME"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "SUSPEND"
+            }
+         ],
+         "property": "INFCRINTEREST",
+         "bookingPy": "50010",
+         "bookingCm": "50001",
+         "negBookingPy": "55053",
+         "negBookingCm": "55052",
+         "bookingPm": "50001",
+         "negBookingPm": "55052"
+      },
+      {
+         "adjustCm": "50001",
+         "AcctAction": [
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "CAPITALISE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "MAKE.DUE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "REPAY"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "ACCRUE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "DEBIT"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "CREDIT"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "PAY"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "ADJUST"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "ADJUST.BILL"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "CAPTURE.BILL"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "DEFER.MAKEDUE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "DEFER.CAPITALISE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "PAYOFF.CAPITALISE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "RESUME"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "SUSPEND"
+            }
+         ],
+         "property": "BUNDLEINTEREST",
+         "bookingPy": "50010",
+         "bookingCm": "50001",
+         "negBookingPy": "55053",
+         "negBookingCm": "55052",
+         "bookingPm": "50001",
+         "negBookingPm": "55052"
+      },
+      {
+         "adjustCm": "51001",
+         "AcctAction": [
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "CAPITALISE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "ACCRUE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "MAKE.DUE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "REPAY"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "DEBIT"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "CREDIT"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "PAY"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "ADJUST"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "ADJUST.BILL"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "CAPTURE.BILL"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "DEFER.MAKEDUE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "DEFER.CAPITALISE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "PAYOFF.CAPITALISE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "SUSPEND"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "RESUME"
+            }
+         ],
+         "property": "PENALINT",
+         "bookingPy": "51010",
+         "bookingCm": "51001",
+         "negBookingPy": "55053",
+         "negBookingCm": "55052",
+         "bookingPm": "51001",
+         "negBookingPm": "55052"
+      },
+      {
+         "adjustCm": "51001",
+         "AcctAction": [
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "CAPITALISE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "ACCRUE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "MAKE.DUE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "REPAY"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "DEBIT"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "CREDIT"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "PAY"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "ADJUST"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "ADJUST.BILL"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "CAPTURE.BILL"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "DEFER.MAKEDUE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "DEFER.CAPITALISE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "PAYOFF.CAPITALISE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "SUSPEND"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "RESUME"
+            }
+         ],
+         "property": "DRINTEREST",
+         "bookingPy": "51010",
+         "bookingCm": "51001",
+         "negBookingPy": "55053",
+         "negBookingCm": "55052",
+         "bookingPm": "51001",
+         "negBookingPm": "55052"
+      },
+      {
+         "adjustCm": "51001",
+         "AcctAction": [
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "CAPITALISE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "ACCRUE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "MAKE.DUE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "REPAY"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "DEBIT"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "CREDIT"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "PAY"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "ADJUST"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "ADJUST.BILL"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "CAPTURE.BILL"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "DEFER.MAKEDUE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "DEFER.CAPITALISE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "PAYOFF.CAPITALISE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "RESUME"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "SUSPEND"
+            }
+         ],
+         "property": "INFDRINTEREST",
+         "bookingPy": "51010",
+         "bookingCm": "51001",
+         "negBookingPy": "55053",
+         "negBookingCm": "55052",
+         "bookingPm": "51001",
+         "negBookingPm": "55052"
+      },
+      {
+         "adjustCm": "52251",
+         "AcctAction": [
+            {
+               "acctRule": "ACCOUNTS-CHARGE",
+               "acctAction": "MAKE.DUE"
+            },
+            {
+               "acctRule": "ACCOUNTS-CHARGE",
+               "acctAction": "CAPITALISE"
+            },
+            {
+               "acctRule": "ACCOUNTS-CHARGE",
+               "acctAction": "DEFER.MAKEDUE"
+            },
+            {
+               "acctRule": "ACCOUNTS-CHARGE",
+               "acctAction": "DEFER.CAPITALISE"
+            },
+            {
+               "acctRule": "ACCOUNTS-CHARGE",
+               "acctAction": "ACT.CAPITALISE"
+            },
+            {
+               "acctRule": "ACCOUNTS-CHARGE",
+               "acctAction": "ACT.MAKE.DUE"
+            },
+            {
+               "acctRule": "ACCOUNTS-CHARGE",
+               "acctAction": "ADJUST.BILL"
+            },
+            {
+               "acctRule": "ACCOUNTS-CHARGE",
+               "acctAction": "ADJUST.INFO.BILL"
+            },
+            {
+               "acctRule": "ACCOUNTS-CHARGE",
+               "acctAction": "CAPTURE.BILL"
+            },
+            {
+               "acctRule": "ACCOUNTS-CHARGE",
+               "acctAction": "PAY"
+            },
+            {
+               "acctRule": "ACCOUNTS-CHARGE",
+               "acctAction": "REPAY"
+            },
+            {
+               "acctRule": "ACCOUNTS-CHARGE",
+               "acctAction": "CREDIT"
+            },
+            {
+               "acctRule": "ACCOUNTS-CHARGE",
+               "acctAction": "DEBIT"
+            },
+            {
+               "acctRule": "ACCOUNTS-CHARGE",
+               "acctAction": "SUSPEND"
+            },
+            {
+               "acctRule": "ACCOUNTS-CHARGE",
+               "acctAction": "RESUME"
+            },
+            {
+               "acctRule": "ACCOUNTS-CHARGE",
+               "acctAction": "PAYOFF.CAPITALISE"
+            }
+         ],
+         "accrueAmort": "ACCRUE",
+         "property": "MGMTFEE",
+         "bookingPy": "52252",
+         "bookingCm": "52251",
+         "accruePeriod": "SCHEDULE",
+         "bookingPm": "52251"
+      },
+      {
+         "adjustCm": "51001",
+         "AcctAction": [
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "CAPITALISE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "ACCRUE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "MAKE.DUE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "REPAY"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "DEBIT"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "CREDIT"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "PAY"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "ADJUST"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "ADJUST.BILL"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "CAPTURE.BILL"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "DEFER.MAKEDUE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "DEFER.CAPITALISE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "PAYOFF.CAPITALISE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "SUSPEND"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "RESUME"
+            }
+         ],
+         "property": "OVDLIMITFEES",
+         "bookingPy": "51010",
+         "bookingCm": "51001",
+         "bookingPm": "51001"
+      },
+      {
+         "adjustCm": "51001",
+         "AcctAction": [
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "CAPITALISE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "ACCRUE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "MAKE.DUE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "REPAY"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "DEBIT"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "CREDIT"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "PAY"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "ADJUST"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "ADJUST.BILL"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "CAPTURE.BILL"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "DEFER.MAKEDUE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "DEFER.CAPITALISE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "PAYOFF.CAPITALISE"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "SUSPEND"
+            },
+            {
+               "acctRule": "ACCOUNTS-INTEREST",
+               "acctAction": "RESUME"
+            }
+         ],
+         "property": "UTLLIMITFEES",
+         "bookingPy": "51010",
+         "bookingCm": "51001",
+         "bookingPm": "51001"
+      },
+      {
+         "AcctAction": [
+            {
+               "acctRule": "ACCOUNTS-LIMIT",
+               "acctAction": "UPDATE.BALANCE"
+            },
+            {
+               "acctRule": "ACCOUNTS-LIMIT",
+               "acctAction": "UPDATE.HIS.BALANCE"
+            },
+            {
+               "acctRule": "ACCOUNTS-LIMIT",
+               "acctAction": "CLOSE"
+            }
+         ],
+         "property": "LIMIT"
+      }
+   ],
+   "idComp4": "20120614",
+   "deptCode": "1",
+   "idComp2": "ACCOUNTING"
+}

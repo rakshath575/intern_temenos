@@ -1,0 +1,347 @@
+{
+   "dateTime": ["2605030515"],
+   "product": "CURRENT.ACCOUNT",
+   "currNo": "4",
+   "description": ["Current Account"],
+   "CalcProperty": [
+      {
+         "sourceType": "COUNT",
+         "calcProperty": "CHEQUEWD"
+      },
+      {
+         "sourceType": "DR.MAXIMUM",
+         "sourceBalance": "CURBALANCE",
+         "calcProperty": "HIGHESTDEBIT"
+      },
+      {
+         "sourceType": "CR.DAILY",
+         "sourceBalance": "COMBINEDBAL",
+         "calcProperty": "CRINTEREST"
+      },
+      {
+         "sourceType": "DR.DAILY",
+         "sourceBalance": "COMBINEDBAL",
+         "calcProperty": "DRINTEREST"
+      },
+      {
+         "sourceType": "CR.DAILY",
+         "sourceBalance": "CURBALANCE",
+         "calcProperty": "BUNDLEINTEREST"
+      }
+   ],
+   "fullDesc": ["Current Account"],
+   "authoriser": "28408_OFFICER",
+   "parentProduct": "CURRENT.PARENT.STD",
+   "productGroup": "CURRENT.ACCOUNTS",
+   "coCode": "GB0010001",
+   "inputter": ["28408_OFFICER"],
+   "currency": [
+      "USD",
+      "GBP",
+      "EUR",
+      "SGD",
+      "CAD"
+   ],
+   "Property": [
+      {
+         "property": "ELIGIBILITY",
+         "PrdProperty": [{
+            "prdProperty": "CA.AGE.GT.18.YEARS",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "MGMTFEE",
+         "PrdProperty": [{
+            "prdProperty": "3",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "SCHEDULE",
+         "PrdProperty": [{
+            "prdProperty": "AR.INT.CR.DR.BUNDLE.FEE+PERIODIC.CHARGES",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "FACILITY",
+         "PrdProperty": [{
+            "prdProperty": "CURRENT.ACCOUNT",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "CARDISSUEFEE",
+         "PrdProperty": [{
+            "prdProperty": "10",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "ARRANGEMENT.RULES",
+         "PrdProperty": [{
+            "prdProperty": "CURRENT.ACCOUNT+CARD.RESTRICT",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "PRODUCT.QUALIFIER.RULES",
+         "PrdProperty": [{
+            "prdProperty": "CURRENT.ACCOUNT.PQ",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "STATEMENT",
+         "PrdProperty": [{
+            "prdProperty": "CURRENT.ACCOUNT",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "LIMITFEES",
+         "PrdProperty": [{
+            "prdProperty": "35",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "PAYFEES",
+         "PrdProperty": [{
+            "prdProperty": "35",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "RETURNFEES",
+         "PrdProperty": [{
+            "prdProperty": "35",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "NSFREVERSALFEES",
+         "PrdProperty": [{
+            "prdProperty": "35",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "BALANCE.AVAILABILITY",
+         "PrdProperty": [{
+            "prdProperty": "ACCOUNTS.WITH.NSF",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "CONSTRAINT",
+         "PrdProperty": [{
+            "prdProperty": "ACCOUNTS",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "ACTIVITY.CHARGES",
+         "PrdProperty": [{
+            "prdProperty": "CURRENT.ACCOUNT",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "PRESENTATION",
+         "PrdProperty": [{
+            "prdProperty": "ACCOUNTS.WITH.NSF",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "PREFPRICING",
+         "PrdProperty": [{
+            "prdProperty": "CURRENT.ACCOUNT.PRICING",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "DORCLOSEADVFEE",
+         "PrdProperty": [{
+            "prdProperty": "5",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "CLOSURE",
+         "PrdProperty": [{
+            "prdProperty": "CURRENT.ACCOUNT.WITH.CLOSURE.WAIVER",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "AGENT.COMMISSION",
+         "PrdProperty": [{
+            "prdProperty": "AGENT.COMMISSION",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "BALANCE",
+         "PrdProperty": [{
+            "prdProperty": "CURRENT.ACCOUNT",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "CHEQUEWD",
+         "PrdProperty": [{
+            "prdProperty": "CHEQUE.WITHDRAWALS",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "HIGHESTDEBIT",
+         "PrdProperty": [{
+            "prdProperty": "HIGHEST.DEBIT",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "PERIODICCHARGES",
+         "PrdProperty": [{
+            "prdProperty": "CURRENT.ACCOUNT",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "REWARDS.POINTS",
+         "PrdProperty": [{
+            "prdProperty": "REWARDS.POINTS",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "TAX",
+         "PrdProperty": [{
+            "prdProperty": "WHT.ACCOUNTS",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "ALERTS",
+         "PrdProperty": [{
+            "prdProperty": "ACCOUNTS",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "BUNDLEINTEREST",
+         "PrdProperty": [{
+            "prdProperty": "AB.CURRENT+SAVINGS.INT.BONUS",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "CHARGE.OVERRIDE",
+         "PrdProperty": [{
+            "prdProperty": "MODIFY.CHARGES",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "CRINTEREST",
+         "PrdProperty": [{
+            "prdProperty": "AR.CURRENT",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+  	 "property": "DRINTEREST",
+  	 "PrdProperty": [ {
+    	    "prdProperty": "AR.OVERDRAFT.6PCT",
+      	    "arrLink": "NON.TRACKING"
+    	 }, {
+    	   "prdProperty": "AR.OVERDRAFT.7PCT",
+      	   "arrLink": "NON.TRACKING",
+      	   "effective": "6M"
+    	 } ]
+      },
+      {
+         "property": "LIMIT",
+         "PrdProperty": [{
+            "prdProperty": "OVERDRAFT",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "MESSAGING",
+         "PrdProperty": [{
+            "prdProperty": "ACCOUNTS",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "DORMANCY",
+         "PrdProperty": [{
+            "prdProperty": "CURRENT.ACCOUNT",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "DORMANCYFEE",
+         "PrdProperty": [{
+            "prdProperty": "FLAT.FEE.5",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "ACCOUNTING",
+         "PrdProperty": [{
+            "prdProperty": "ACCOUNTS",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "ACTIVITY.MAPPING",
+         "PrdProperty": [{
+            "prdProperty": "ACCOUNTS",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "BALANCE.MAINTENANCE",
+         "PrdProperty": [{
+            "prdProperty": "NEGOTIABLE",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "CUSTOMER",
+         "PrdProperty": [{
+            "prdProperty": "NEGOTIABLE",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "OFFICERS",
+         "PrdProperty": [{
+            "prdProperty": "RETAIL",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "PAYOFF",
+         "PrdProperty": [{
+            "prdProperty": "ACCOUNTS",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "PRICINGADJUSTMENT",
+         "PrdProperty": [{
+            "prdProperty": "ADJUSTMENTS",
+            "arrLink": "NON.TRACKING"
+         }]
+      }
+   ],
+   "effectiveDate": "20120614",
+   "deptCode": "1"
+}

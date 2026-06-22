@@ -1,0 +1,202 @@
+{
+   "dateTime": ["2605030459"],
+   "currNo": "3",
+   "description": ["Accounts Transaction Mapping"],
+   "defaultNegotiable": "NO",
+   "defEventActivity": "ACCOUNTS-DEFAULT.EVENT-ARRANGEMENT",
+   "defDbActivity": "ACCOUNTS-DEBIT-ARRANGEMENT",
+   "authoriser": "80490_OFFICER",
+   "idComp1": "SAVINGS.ACCOUNT",
+   "Transaction": [
+      {
+         "txnActivity": "ACCOUNTS-LCYCASHDEP-ARRANGEMENT",
+         "transaction": "52"
+      },
+      {
+         "txnActivity": "ACCOUNTS-LCYCASHDRAW-ARRANGEMENT",
+         "transaction": "2"
+      },
+      {
+         "txnActivity": "ACCOUNTS-LCYCASHBACK-ARRANGEMENT",
+         "transaction": "26"
+      },
+      {
+         "txnActivity": "ACCOUNTS-FCYCASHDEP-ARRANGEMENT",
+         "transaction": "89"
+      },
+      {
+         "txnActivity": "ACCOUNTS-FCYCASHDRAW-ARRANGEMENT",
+         "transaction": "90"
+      },
+      {
+         "txnActivity": "ACCOUNTS-FCYCASHBACK-ARRANGEMENT",
+         "transaction": "107"
+      },
+      {
+         "txnActivity": "ACCOUNTS-TRANSFEROUT-ARRANGEMENT",
+         "transaction": "213"
+      },
+      {
+         "txnActivity": "ACCOUNTS-TRANSFERIN-ARRANGEMENT",
+         "transaction": "258"
+      },
+      {
+         "txnActivity": "ACCOUNTS-LCYCHQDEP-ARRANGEMENT",
+         "txnServiceGroup": "ISSUE.CHQ",
+         "transaction": "93"
+      },
+      {
+         "txnActivity": "ACCOUNTS-FCYCHQDEP-ARRANGEMENT",
+         "txnServiceGroup": "ISSUE.CHQ",
+         "transaction": "96"
+      },
+      {
+         "txnActivity": "ACCOUNTS-LCYCHQCLG-ARRANGEMENT",
+         "txnServiceGroup": "ISSUE.CHQ",
+         "transaction": "92"
+      },
+      {
+         "txnActivity": "ACCOUNTS-ONUSCHQDEP-ARRANGEMENT",
+         "txnServiceGroup": "ISSUE.CHQ",
+         "transaction": "49"
+      },
+      {
+         "txnActivity": "ACCOUNTS-BUYTC-ARRANGEMENT",
+         "transaction": "55"
+      },
+      {
+         "txnActivity": "ACCOUNTS-SELLTC-ARRANGEMENT",
+         "transaction": "5"
+      },
+      {
+         "txnActivity": "ACCOUNTS-SETTLE-PAYOFF",
+         "transaction": "888"
+      },
+      {
+         "txnActivity": "ACCOUNTS-SETTLE-PAYOFF",
+         "transaction": "889"
+      },
+      {
+         "txnActivity": "ACCOUNTS-ATMDRAW-ARRANGEMENT",
+         "txnServiceGroup": "CARD.ISSUE",
+         "transaction": "866"
+      },
+      {
+         "txnActivity": "ACCOUNTS-POS.PAYMENT-ARRANGEMENT",
+         "txnServiceGroup": "CARD.ISSUE",
+         "transaction": "867"
+      },
+      {
+         "txnActivity": "ACCOUNTS-ACH.DEBIT-ARRANGEMENT",
+         "transaction": "868"
+      },
+      {
+         "txnActivity": "ACCOUNTS-ENCASHCHQ-ARRANGEMENT",
+         "transaction": "42"
+      },
+      {
+         "txnActivity": "ACCOUNTS-PAYROLL.CREDIT-ARRANGEMENT",
+         "transaction": "2000"
+      },
+      {
+         "txnActivity": "ACCOUNTS-PENSION.PLAN.CREDIT-ARRANGEMENT",
+         "transaction": "2001"
+      },
+      {
+         "txnActivity": "ACCOUNTS-BILL.PAYMENT-ARRANGEMENT",
+         "transaction": "2002"
+      },
+      {
+         "txnActivity": "ACCOUNTS-APPLYPAYMENT-ACCOUNTS.PAYMENT.RULES",
+         "transaction": "2003"
+      }
+   ],
+   "EventRef": [
+      {
+         "eventRef": "RS.BENEFICIARY.OF.MAINTENANCE.SWEEP",
+         "eventActivity": "ACCOUNTS-SETUP.MAINT.SWEEP.BENEFICIARY-ARRANGEMENT",
+         "eventServiceGroup": "MAIN.SWEEP"
+      },
+      {
+         "eventRef": "RS.CONTRIBUTOR.OF.MAINTANANCE.SWEEP",
+         "eventActivity": "ACCOUNTS-SETUP.MAINT.SWEEP.CONTRIBUTOR-ARRANGEMENT",
+         "eventServiceGroup": "MAIN.SWEEP"
+      },
+      {
+         "eventRef": "RS.BENEFICIARY.OF.SURPLUS.SWEEP",
+         "eventActivity": "ACCOUNTS-SETUP.SURP.SWEEP.BENEFICIARY-ARRANGEMENT",
+         "eventServiceGroup": "SURP.SWEEP"
+      },
+      {
+         "eventRef": "RS.CONTRIBUTOR.OF.SURPLUS.SWEEP",
+         "eventActivity": "ACCOUNTS-SETUP.SURP.SWEEP.CONTRIBUTOR-ARRANGEMENT",
+         "eventServiceGroup": "SURP.SWEEP"
+      },
+      {
+         "eventRef": "PO.BENEFICIARY.OF.SURPLUS.SWEEP",
+         "eventActivity": "ACCOUNTS-SETUP.CASH.POOL.BENEFICIARY-ARRANGEMENT",
+         "eventServiceGroup": "CASH.POOL"
+      },
+      {
+         "eventRef": "PO.CONTRIBUTOR.OF.SURPLUS.SWEEP",
+         "eventActivity": "ACCOUNTS-SETUP.CASH.POOL.CONTRIBUTOR-ARRANGEMENT",
+         "eventServiceGroup": "CASH.POOL"
+      },
+      {
+         "eventRef": "ISSUE.VISA.CARD",
+         "eventActivity": "ACCOUNTS-ISSUE.CARD-ARRANGEMENT",
+         "eventServiceGroup": "CARD.ISSUE"
+      },
+      {
+         "eventRef": "ISSUE.SB.CHEQUE.BOOK",
+         "eventActivity": "ACCOUNTS-ISSUE.CHEQUE.BOOK-ARRANGEMENT",
+         "eventServiceGroup": "ISSUE.CHQ"
+      },
+      {
+         "eventRef": "ISSUE.CD.CHEQUE.BOOK",
+         "eventActivity": "ACCOUNTS-ISSUE.CHEQUE.BOOK-ARRANGEMENT",
+         "eventServiceGroup": "ISSUE.CHQ"
+      },
+      {
+         "eventRef": "STO.BALANCE.PAYMENTS",
+         "eventActivity": "ACCOUNTS-BALANCE.STO.SETUP-ARRANGEMENT",
+         "eventServiceGroup": "STO"
+      },
+      {
+         "eventRef": "STO.PERIODIC.PAYMENT",
+         "eventActivity": "ACCOUNTS-PERIODIC.STO.SETUP-ARRANGEMENT",
+         "eventServiceGroup": "STO"
+      },
+      {
+         "eventRef": "LIQUIDATION.ACCOUNT",
+         "eventActivity": "ACCOUNTS-SETUP.LIQUDATION.AC-ARRANGEMENT",
+         "eventServiceGroup": "LIQUIDATE"
+      },
+      {
+         "eventRef": "FUNDING.ACCOUNT",
+         "eventActivity": "ACCOUNTS-SETUP.FUNDING.AC-ARRANGEMENT",
+         "eventServiceGroup": "FUNDING"
+      },
+      {
+         "eventRef": "DD.DDI.SETTLE",
+         "eventActivity": "ACCOUNTS-SETUP.DD-ARRANGEMENT",
+         "eventServiceGroup": "DIR.DEBIT"
+      },
+      {
+         "eventRef": "NEW.TRANS.STOP",
+         "eventActivity": "ACCOUNTS-SETUP.STOP.INSTRUCTION-ARRANGEMENT",
+         "eventServiceGroup": "SETUP.STOP"
+      },
+      {
+         "eventRef": "AMEND.TRANS.STOP",
+         "eventActivity": "ACCOUNTS-AMEND.STOP.INSTRUCTION-ARRANGEMENT",
+         "eventServiceGroup": "AMEND.STOP"
+      }
+   ],
+   "coCode": "GB0010001",
+   "inputter": ["80490_OFFICER"],
+   "idComp4": "20120614",
+   "deptCode": "1",
+   "defCrActivity": "ACCOUNTS-CREDIT-ARRANGEMENT",
+   "idComp2": "ACTIVITY.MAPPING"
+}

@@ -1,0 +1,298 @@
+{
+   "dateTime": ["2605030459"],
+   "product": "SAVINGS.ACCOUNT",
+   "currNo": "3",
+   "description": ["Savings Account"],
+   "CalcProperty": [
+      {
+         "sourceType": "TXN.AMOUNT",
+         "calcProperty": "TXNFEE"
+      },
+      {
+         "sourceType": "TXN.AMOUNT",
+         "calcProperty": "MINBALFEE"
+      },
+      {
+         "sourceType": "CR.DAILY",
+         "sourceBalance": "CURBALANCE",
+         "calcProperty": "CRINTEREST"
+      }
+   ],
+   "fullDesc": ["Savings Account"],
+   "authoriser": "80490_OFFICER",
+   "parentProduct": "SAVINGS.PARENT.STD",
+   "productGroup": "SAVINGS.ACCOUNTS",
+   "coCode": "GB0010001",
+   "inputter": ["80490_OFFICER"],
+   "currency": ["USD"],
+   "Property": [
+      {
+         "property": "ELIGIBILITY",
+         "PrdProperty": [{
+            "prdProperty": "SAVINGS.ACCOUNT",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "CRINTEREST",
+         "PrdProperty": [{
+            "prdProperty": "AR.SAVINGS.BAND.AMOUNT",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "PREFPRICING",
+         "PrdProperty": [{
+            "prdProperty": "SAVINGS.ACCOUNT.PRICING",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "MGMTFEE",
+         "PrdProperty": [{
+            "prdProperty": "3",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "SCHEDULE",
+         "PrdProperty": [{
+            "prdProperty": "AR.INT.MGMT.FEE.CR",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "STATEMENT",
+         "PrdProperty": [{
+            "prdProperty": "SAVINGS.ACCOUNT",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "LIMITFEES",
+         "PrdProperty": [{
+            "prdProperty": "35",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "PAYFEES",
+         "PrdProperty": [{
+            "prdProperty": "35",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "RETURNFEES",
+         "PrdProperty": [{
+            "prdProperty": "35",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "NSFREVERSALFEES",
+         "PrdProperty": [{
+            "prdProperty": "35",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "BALANCE.AVAILABILITY",
+         "PrdProperty": [{
+            "prdProperty": "ACCOUNTS.WITH.NSF",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "CONSTRAINT",
+         "PrdProperty": [{
+            "prdProperty": "ACCOUNTS",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "ACTIVITY.CHARGES",
+         "PrdProperty": [{
+            "prdProperty": "SAVINGS.ACCOUNT.WITH.NSF",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "PRESENTATION",
+         "PrdProperty": [{
+            "prdProperty": "SAVINGS.ACCOUNTS.WITH.NSF",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "PRODUCT.QUALIFIER.RULES",
+         "PrdProperty": [{
+            "prdProperty": "SAVINGS.ACCOUNT.DORMANCY",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "DORCLOSEADVFEE",
+         "PrdProperty": [{
+            "prdProperty": "5",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "AGENT.COMMISSION",
+         "PrdProperty": [{
+            "prdProperty": "AGENT.COMMISSION",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "ARRANGEMENT.RULES",
+         "PrdProperty": [{
+            "prdProperty": "SAVINGS.ACCOUNT",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "MINBALFEE",
+         "PrdProperty": [{
+            "prdProperty": "5",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "TXNFEE",
+         "PrdProperty": [{
+            "prdProperty": "10",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "REWARDS.POINTS",
+         "PrdProperty": [{
+            "prdProperty": "REWARDS.POINTS",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "CLOSUREFEE",
+         "PrdProperty": [{
+            "prdProperty": "10",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "ACCOUNTING",
+         "PrdProperty": [{
+            "prdProperty": "ACCOUNTS",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "ACTIVITY.MAPPING",
+         "PrdProperty": [{
+            "prdProperty": "ACCOUNTS",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "ALERTS",
+         "PrdProperty": [{
+            "prdProperty": "ACCOUNTS",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "BALANCE",
+         "PrdProperty": [{
+            "prdProperty": "SAVINGS.ACCOUNT",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "BALANCE.MAINTENANCE",
+         "PrdProperty": [{
+            "prdProperty": "NEGOTIABLE",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "CHARGE.OVERRIDE",
+         "PrdProperty": [{
+            "prdProperty": "MODIFY.CHARGES",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "CLOSURE",
+         "PrdProperty": [{
+            "prdProperty": "SAVINGS.ACCOUNTS",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "CUSTOMER",
+         "PrdProperty": [{
+            "prdProperty": "NEGOTIABLE",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "MESSAGING",
+         "PrdProperty": [{
+            "prdProperty": "ACCOUNTS",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "OFFICERS",
+         "PrdProperty": [{
+            "prdProperty": "RETAIL",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "TAX",
+         "PrdProperty": [{
+            "prdProperty": "WHT.ACCOUNTS",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "PAYOFF",
+         "PrdProperty": [{
+            "prdProperty": "ACCOUNTS",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "DORMANCY",
+         "PrdProperty": [{
+            "prdProperty": "SAVINGS.ACCOUNT",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "DORMANCYFEE",
+         "PrdProperty": [{
+            "prdProperty": "FLAT.FEE.5",
+            "arrLink": "TRACKING"
+         }]
+      },
+      {
+         "property": "ACCREPORTING",
+         "PrdProperty": [{
+            "prdProperty": "ACCOUNT.REPORTING",
+            "arrLink": "NON.TRACKING"
+         }]
+      },
+      {
+         "property": "PRICINGADJUSTMENT",
+         "PrdProperty": [{
+            "prdProperty": "ADJUSTMENTS",
+            "arrLink": "NON.TRACKING"
+         }]
+      }
+   ],
+   "effectiveDate": "20120614",
+   "deptCode": "1"
+}

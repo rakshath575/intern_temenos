@@ -1,0 +1,14 @@
+{
+   "idComp1": "CURRENT.ACCOUNT",
+   "dateTime": ["2605030515"],
+   "currNo": "3",
+   "coCode": "GB0010001",
+   "description": ["Fully Negotialbe"],
+   "defaultNegotiable": "YES",
+   "inputter": ["28408_OFFICER"],
+   "idComp5": "20120614",
+   "idComp3": "EUR",
+   "authoriser": "28408_OFFICER",
+   "deptCode": "1",
+   "idComp2": "BALANCE.MAINTENANCE"
+}

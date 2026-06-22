@@ -1,0 +1,72 @@
+{
+   "dateTime": ["2605030515"],
+   "NrAttribute": [
+      {
+         "nrOptions": ["NON-NEGOTIABLE"],
+         "nrAttribute": "INT.CLOSING.ADVICE"
+      },
+      {
+         "nrOptions": ["NON-NEGOTIABLE"],
+         "nrAttribute": "FQU1.PRINT.STMT.TYPE"
+      },
+      {
+         "nrOptions": ["NON-NEGOTIABLE"],
+         "nrAttribute": "FQU1.STMT.ADD.ON"
+      },
+      {
+         "nrOptions": ["NON-NEGOTIABLE"],
+         "nrAttribute": "FQU1.PRINT.ATTR.NAME"
+      }
+   ],
+   "currNo": "3",
+   "IntStmtName": [{
+      "intStmtName": "MONTHLY",
+      "IntStmtProperty": [
+         {
+            "intStmtFreq": "e0Y e1M e0W o31D e0F",
+            "intStmtProperty": "DRINTEREST"
+         },
+         {
+            "intStmtFreq": "e0Y e1M e0W o31D e0F",
+            "intStmtProperty": "CRINTEREST"
+         }
+      ]
+   }],
+   "intClosingAdvice": "Y",
+   "description": ["Current Account Statement Condition"],
+   "defaultNegotiable": "YES",
+   "stmtInfoProperty": [
+      "DRINTEREST",
+      "CRINTEREST",
+      "MGMTFEE"
+   ],
+   "defaultAttrOption": "RESETTING",
+   "idComp1": "CURRENT.ACCOUNT",
+   "coCode": "GB0010001",
+   "inputter": ["28408_OFFICER"],
+   "interestScale": "NO",
+   "idComp5": "20120614",
+   "fqu1PrintStmtType": "AR.STATEMENT",
+   "idComp2": "STATEMENT",
+   "taxAdvice": "NO",
+   "fqu1DetailedStatement": "YES",
+   "authoriser": "28408_OFFICER",
+   "stmtFqu1": ["20180331M0131"],
+   "descriptStatement": "NO",
+   "Fqu1StmtAddOn": [
+      {
+         "fqu1AddOnReqd": "YES",
+         "fqu1StmtAddOn": "BALANCE.SUMMARY"
+      },
+      {
+         "fqu1AddOnReqd": "YES",
+         "fqu1StmtAddOn": "RATE.CHANGE"
+      }
+   ],
+   "ifNoMovement": "NO",
+   "Fqu1PrintAttrName": [
+      {"fqu1PrintAttrName": "Printing.Option"},
+      {"fqu1PrintAttrName": "Statement.Image"}
+   ],
+   "deptCode": "1"
+}

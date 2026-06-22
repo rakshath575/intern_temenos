@@ -1,0 +1,14 @@
+{
+   "idComp1": "SAVINGS.ACCOUNT",
+   "dateTime": ["2605030459"],
+   "currNo": "3",
+   "coCode": "GB0010001",
+   "description": ["Rewards Points"],
+   "defaultNegotiable": "YES",
+   "inputter": ["80490_OFFICER"],
+   "override": ["AA-AA.PRD.DES.ALREADY.EXISTS}Amending a product condition with an older effective date may result in enormous reverse and replay"],
+   "idComp4": "20120614",
+   "authoriser": "80490_OFFICER",
+   "deptCode": "1",
+   "idComp2": "REWARDS.POINTS"
+}

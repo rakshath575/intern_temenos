@@ -1,0 +1,13 @@
+{
+   "idComp1": "SAVINGS.ACCOUNT",
+   "dateTime": ["2605030459"],
+   "currNo": "3",
+   "coCode": "GB0010001",
+   "description": ["Agent Commission"],
+   "defaultNegotiable": "YES",
+   "inputter": ["80490_OFFICER"],
+   "idComp4": "20120614",
+   "authoriser": "80490_OFFICER",
+   "deptCode": "1",
+   "idComp2": "AGENT.COMMISSION"
+}

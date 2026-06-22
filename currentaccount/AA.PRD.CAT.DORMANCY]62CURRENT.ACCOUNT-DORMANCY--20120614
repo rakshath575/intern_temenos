@@ -1,0 +1,100 @@
+{
+   "Status": [
+      {
+         "chargeFrequency": "e0Y e1M e0W e0D e0F",
+         "noticeFreq": "e0Y e1M e0W e0D e0F",
+         "period": "12M",
+         "ExceptionApi": [
+            {"exceptionApi": "AA.LOCAL.IS.CUSTOMER.PRIVATE"},
+            {"exceptionRule": "IS.ACCOUNT.RESTRICTED"},
+            {"exceptionRule": "WORKING.BAL.LCY.GE.100"},
+            {"exceptionRule": "WORKING.BAL.LT.0"}
+         ],
+         "autoResetStatus": "YES",
+         "status": "INACTIVE",
+         "noticeDays": "10"
+      },
+      {
+         "chargeFrequency": "e0Y e1M e0W e0D e0F",
+         "noticeFreq": "e0Y e1M e0W e0D e0F",
+         "period": "24M",
+         "autoResetStatus": "YES",
+         "status": "DORMANT"
+      },
+      {
+         "period": "31M",
+         "status": "CLOSEREADY"
+      },
+      {
+         "period": "5M",
+         "status": "UNCLAIMED"
+      }
+   ],
+   "dateTime": ["2605030515"],
+   "currNo": "3",
+   "ActivityInitiation": [
+      {
+         "activityInitiation": "USER",
+         "includeIndicator": "EXCLUDE"
+      },
+      {
+         "activityInitiation": "CUSTOMER",
+         "autoResetActivity": "YES",
+         "includeIndicator": "INCLUDE"
+      },
+      {
+         "autoResetActivity": "YES",
+         "activityClass": "ACCOUNTS-SUBSCRIBE-ALERTS",
+         "includeIndicator": "INCLUDE"
+      },
+      {
+         "autoResetActivity": "YES",
+         "activityClass": "ACCOUNTS-UPDATE-SETTLEMENT",
+         "includeIndicator": "INCLUDE"
+      },
+      {
+         "autoResetActivity": "YES",
+         "activityClass": "ACCOUNTS-CHANGE-CUSTOMER",
+         "includeIndicator": "INCLUDE"
+      },
+      {
+         "autoResetActivity": "YES",
+         "activityClass": "ACCOUNTS-CHANGE.PRODUCT-ARRANGEMENT",
+         "includeIndicator": "INCLUDE"
+      },
+      {
+         "autoResetActivity": "YES",
+         "activityClass": "ACCOUNTS-RENEGOTIATE-ARRANGEMENT",
+         "includeIndicator": "INCLUDE"
+      },
+      {
+         "autoResetActivity": "YES",
+         "activityClass": "ACCOUNTS-RESET-ARRANGEMENT",
+         "includeIndicator": "INCLUDE"
+      },
+      {
+         "autoResetActivity": "YES",
+         "activityClass": "ACCOUNTS-CHANGE-PAYMENT.SCHEDULE",
+         "includeIndicator": "INCLUDE"
+      },
+      {
+         "autoResetActivity": "YES",
+         "activityClass": "ACCOUNTS-UPDATE-CUSTOMER",
+         "includeIndicator": "INCLUDE"
+      },
+      {
+         "activityName": "ACCOUNTS-DEPLIQ-ARRANGEMENT",
+         "includeIndicator": "EXCLUDE"
+      }
+   ],
+   "description": ["Current Account Dormancy Condition"],
+   "defaultNegotiable": "NO",
+   "authoriser": "28408_OFFICER",
+   "idComp1": "CURRENT.ACCOUNT",
+   "coCode": "GB0010001",
+   "inputter": ["28408_OFFICER"],
+   "override": ["AA-AA.PRD.DES.ALREADY.EXISTS}Amending a product condition with an older effective date, may result in enormous reverse and replay"],
+   "idComp4": "20120614",
+   "deptCode": "1",
+   "idComp2": "DORMANCY"
+}

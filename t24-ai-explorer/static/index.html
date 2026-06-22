@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>T24 AI Explorer</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Bank Product Explainer</p>
+        <h1>Simple Product Guide</h1>
+      </div>
+      <button id="refreshBtn" type="button">Refresh</button>
+    </header>
+
+    <main>
+      <section class="hero-workbench" aria-label="Analyze T24 JSON">
+        <div class="hero-copy">
+          <p class="eyebrow">T24 Product Intelligence</p>
+          <h2>Upload one ZIP. Analyze every product inside.</h2>
+          <p>The app recursively reads all valid T24 records, groups them by product, analyzes every feature file in depth, and builds plain-English reports and relationship maps.</p>
+        </div>
+        <div class="upload-console">
+          <label id="zipDropZone" class="upload-drop primary-upload">
+            <input id="zipFileInput" type="file" accept=".zip,application/zip">
+            <strong>Choose T24 ZIP file</strong>
+            <span>ZIP may contain multiple products and nested folders. Maximum upload: 50 MB.</span>
+          </label>
+          <div class="upload-actions">
+            <button id="analyzeZipBtn" type="button">Analyze ZIP</button>
+            <button id="loadSampleBtn" class="secondary-btn" type="button">Load sample workspace</button>
+          </div>
+          <details class="folder-fallback">
+            <summary>Or analyze an unzipped folder</summary>
+            <label class="upload-drop compact-upload">
+              <input id="jsonFileInput" type="file" multiple webkitdirectory>
+              <strong>Choose JSON folder</strong>
+              <span>Use this when the files are already extracted.</span>
+            </label>
+            <button id="analyzeUploadBtn" class="secondary-btn" type="button">Analyze folder</button>
+          </details>
+          <p id="sourceStatus" class="source-status">Source: sample workspace</p>
+          <div id="archiveSummary" class="archive-summary" hidden></div>
+        </div>
+      </section>
+
+      <section class="overview" aria-label="Overview">
+        <div class="summary">
+          <h2>What this tool explains</h2>
+          <p id="plainSummary">Loading analysis...</p>
+        </div>
+        <div class="metrics" id="metrics"></div>
+      </section>
+
+      <section class="panel full product-map-panel" aria-label="Product line map">
+        <div class="panel-title-row">
+          <div>
+            <p class="eyebrow">Node Relationship Explorer</p>
+            <h2>How Features Connect</h2>
+          </div>
+          <button id="graphResetBtn" class="secondary-btn" type="button">Reset map</button>
+        </div>
+        <div class="graph-legend" aria-label="Graph legend">
+          <span><i class="legend-line structure"></i> Product structure</span>
+          <span><i class="legend-line relation"></i> Business relationship</span>
+          <span><i class="legend-dot"></i> Click a feature to see why it connects</span>
+        </div>
+        <div class="graph-layout">
+          <div id="graphCanvas" class="graph-canvas" aria-label="Interactive product graph"></div>
+          <aside id="graphDetails" class="graph-details" aria-live="polite"></aside>
+        </div>
+      </section>
+
+      <section class="workspace">
+        <aside class="sidebar" aria-label="Products">
+          <h2>Choose Product</h2>
+          <div id="productTabs" class="tabs"></div>
+        </aside>
+
+        <section class="details" aria-live="polite">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Plain Explanation</p>
+              <h2 id="productTitle">Loading</h2>
+            </div>
+            <span id="currencyBadge" class="badge"></span>
+          </div>
+
+          <p id="productSummary" class="lead"></p>
+
+          <article class="panel full brief-panel">
+            <p class="eyebrow">AI Product Brief</p>
+            <h3 id="briefHeadline">Loading brief</h3>
+            <p id="briefSummary" class="lead"></p>
+            <div id="briefSections" class="brief-grid"></div>
+          </article>
+
+          <div class="panel-grid">
+            <article class="panel">
+              <h3>In One Minute</h3>
+              <p id="customerStory"></p>
+            </article>
+
+            <article class="panel">
+              <h3>Automatic Work Done By System</h3>
+              <div id="calculationList" class="stack"></div>
+            </article>
+          </div>
+
+          <article class="panel full">
+            <div class="panel-title-row">
+              <div>
+                <p class="eyebrow">Detailed Feature Cards</p>
+                <h3>Every Feature Explained Separately</h3>
+              </div>
+              <input id="featureSearch" type="search" placeholder="Search a feature">
+            </div>
+            <div id="categoryFilters" class="chip-row"></div>
+            <div id="featureCards" class="feature-card-grid"></div>
+          </article>
+        </section>
+      </section>
+
+      <section class="comparison panel full">
+        <h2>Easy Comparison</h2>
+        <p id="comparisonSummary" class="lead"></p>
+        <div id="comparisonGrid" class="compare-grid"></div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
